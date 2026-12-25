@@ -1,0 +1,12 @@
+streamlit>=1.36
+numpy
+pandas
+plotly
+shap
+torch
+gpytorch
+lightgbm
+scipy
+scikit-learn
+tabdpt
+tabm
